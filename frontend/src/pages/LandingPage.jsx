@@ -8,7 +8,7 @@ import images from "../assets/images.jpg";
 
 const LandingPage = () => {
   const navigate = useNavigate();
-
+  // updated 
   return (
     <div className="w-full min-h-screen bg-gray-50">
       <Navbar />
